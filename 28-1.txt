@@ -1,0 +1,25 @@
+Bitwise Example:
+class Main 
+{
+    public static void main (String[] args) {
+    int a=60; /* 0011 1100   */
+    int b=13; /* 0000 1101   */
+    int c;
+    c=a&b;
+    System.out.print("Ans is : "+c);
+    c=a|b;
+    System.out.print("Ans is : "+c);
+    c=a^b;
+    System.out.print("Ans is : "+c);
+    c=~a;
+    System.out.print("Ans is : "+c);
+ }
+}
+-------------------------
+231. Power of Two [Easy]
+class Solution {
+    public boolean isPowerOfTwo(int n) {
+      //System.out.println("Ans : " + (n&(n-1)));
+        return n>0 && (n&(n-1))==0;
+    }
+}
